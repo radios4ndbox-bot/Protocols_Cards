@@ -12,7 +12,7 @@ viene mai inviato ad alcun server. Il relay vede solo testo cifrato.
 ## Come si usa
 
 1. Sul PC del reparto apri
-   <https://radios4ndbox-bot.github.io/Protocols_Cards/sync-test/pc.html>
+   <https://tc.structurad.it/sync-test/pc.html>
 2. Inquadra il QR con la fotocamera del telefono, in rete mobile.
 3. Sul PC tutti i controlli devono diventare verdi; poi «Invia una card di
    prova» deve farla comparire sul telefono.

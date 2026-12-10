@@ -134,7 +134,7 @@ abbinamento. Il token di Google resta solo in memoria.
 L'ID client OAuth di Google è in `DRIVE_CLIENT_ID` in `prototype/index.html`
 (progetto Google Cloud «Protocol Cards», app in test: accedono solo gli utenti di
 test aggiunti nel progetto). Google lo accetta solo dall'origine autorizzata,
-`https://radios4ndbox-bot.github.io`: da una copia locale il backup resta spento
+`https://tc.structurad.it`: da una copia locale il backup resta spento
 e l'app non contatta Google. Per ricrearlo:
 
 1. [console.cloud.google.com](https://console.cloud.google.com): nuovo progetto,
@@ -145,9 +145,9 @@ e l'app non contatta Google. Per ricrearlo:
    `.../auth/drive.appdata`. Finché l'app è *in test* possono accedere solo gli
    account aggiunti come utenti di test (fino a 100).
 4. Credenziali → Crea credenziali → **ID client OAuth** → *Applicazione web*;
-   origini JavaScript autorizzate: `https://radios4ndbox-bot.github.io`;
+   origini JavaScript autorizzate: `https://tc.structurad.it`;
    URI di reindirizzamento autorizzati:
-   `https://radios4ndbox-bot.github.io/Protocols_Cards/prototype/index.html`.
+   `https://tc.structurad.it/prototype/index.html`.
 5. L'ID client (`….apps.googleusercontent.com`) va in `DRIVE_CLIENT_ID`. Non è
    un segreto: identifica l'app, e Google accetta richieste solo dalle origini
    autorizzate.

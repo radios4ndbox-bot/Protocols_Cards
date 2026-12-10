@@ -2704,7 +2704,7 @@ const Drive = (() => {
   let token = null, scade = 0, timer = null;
   /* Google accetta l'ID solo dall'origine autorizzata nel progetto: da una
      copia locale il backup resta spento. I test lo impostano a mano.   */
-  const ORIGINE = 'https://radios4ndbox-bot.github.io';
+  const ORIGINE = 'https://tc.structurad.it';
   const idClient = () => '__driveClientId' in window ? window.__driveClientId
                        : location.origin === ORIGINE ? DRIVE_CLIENT_ID : '';
   const configurato = () => !!idClient();
@@ -3220,7 +3220,7 @@ document.addEventListener('visibilitychange', () => { if(!document.hidden) cambi
    Il canale è quello del PC (canale.js) con un abbinamento proprio, che
    nasce su questo telefono e passa ai tecnici in un QR. Il nome del
    paziente non viaggia: ai tecnici bastano orario, accettazione, esame. */
-const URL_TECNICI = 'https://radios4ndbox-bot.github.io/Protocols_Cards/tecnico/';
+const URL_TECNICI = 'https://tc.structurad.it/tecnico/';
 const urlTecnici = () => /^https?:$/.test(location.protocol) ? new URL('../tecnico/', location.href).href : URL_TECNICI;
 let tecLink = load('tecnici', null);                 // { t, k, quando }
 let tecUltima = load('tecniciUltima', null);          // { seq, quando, n, h }: senza dati dei pazienti
