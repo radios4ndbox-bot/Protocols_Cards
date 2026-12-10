@@ -147,7 +147,7 @@ e l'app non contatta Google. Per ricrearlo:
 4. Credenziali → Crea credenziali → **ID client OAuth** → *Applicazione web*;
    origini JavaScript autorizzate: `https://tc.structurad.it`;
    URI di reindirizzamento autorizzati:
-   `https://tc.structurad.it/prototype/index.html`.
+   `https://tc.structurad.it/protocol-cards/prototype/index.html`.
 5. L'ID client (`….apps.googleusercontent.com`) va in `DRIVE_CLIENT_ID`. Non è
    un segreto: identifica l'app, e Google accetta richieste solo dalle origini
    autorizzate.

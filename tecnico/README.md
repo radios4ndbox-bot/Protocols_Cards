@@ -10,7 +10,7 @@ dal PC vale l'invio più recente. Le schede di oggi vengono prima, poi il
 planning dei giorni a venire; le eseguite restano attenuate.
 
 Pubblicata su GitHub Pages:
-<https://tc.structurad.it/tecnico/>
+<https://tc.structurad.it/protocol-cards/tecnico/>
 
 ## Collegamento
 

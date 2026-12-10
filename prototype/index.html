@@ -3220,7 +3220,7 @@ document.addEventListener('visibilitychange', () => { if(!document.hidden) cambi
    Il canale è quello del PC (canale.js) con un abbinamento proprio, che
    nasce su questo telefono e passa ai tecnici in un QR. Il nome del
    paziente non viaggia: ai tecnici bastano orario, accettazione, esame. */
-const URL_TECNICI = 'https://tc.structurad.it/tecnico/';
+const URL_TECNICI = 'https://tc.structurad.it/protocol-cards/tecnico/';
 const urlTecnici = () => /^https?:$/.test(location.protocol) ? new URL('../tecnico/', location.href).href : URL_TECNICI;
 let tecLink = load('tecnici', null);                 // { t, k, quando }
 let tecUltima = load('tecniciUltima', null);          // { seq, quando, n, h }: senza dati dei pazienti
